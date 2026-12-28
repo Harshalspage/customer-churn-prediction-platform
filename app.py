@@ -9,7 +9,7 @@ import streamlit as st
 # Configuration
 # ----------------------------
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "reports" / "customer_churn_risk_with_ids.csv"
+DATA_PATH = ROOT / "deployment_data" / "customer_risk_demo.csv"
 
 st.set_page_config(
     page_title="Customer Churn Intelligence",

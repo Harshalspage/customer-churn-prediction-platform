@@ -1,8 +1,12 @@
+streamlit
 pandas
+numpy
+scikit-learn==1.6.1
+lightgbm
+joblib
 openpyxl
 sqlalchemy
 psycopg2-binary
 python-dotenv
 matplotlib
 seaborn
-scikit-learn
