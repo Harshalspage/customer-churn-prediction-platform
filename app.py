@@ -496,8 +496,8 @@ st.write(
     "uses most when making churn predictions."
 )
 
-importance_path = ROOT / "reports" / "feature_importance.csv"
-importance_chart_path = ROOT / "reports" / "figures" / "feature_importance.png"
+importance_path = ROOT / "deployment_data" / "feature_importance.csv"
+importance_chart_path = ROOT / "deployment_data" /" figures " /"feature_importance.png"
 
 if importance_path.exists():
     importance_df = pd.read_csv(importance_path)
@@ -551,8 +551,8 @@ st.write(
     "how the classification threshold changes churn predictions."
 )
 
-evaluation_path = ROOT / "reports" / "test_predictions.csv"
-figures_dir = ROOT / "reports" / "figures"
+evaluation_path = ROOT / "deployment_data" / "test_predictions.csv"
+figures_dir = ROOT / "deployment_data" / "figures"
 
 if evaluation_path.exists():
     eval_df = pd.read_csv(evaluation_path)
